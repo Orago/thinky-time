@@ -1,0 +1,30 @@
+{
+	"compilerOptions": {
+		"target": "es6",
+		"lib": [
+			"es6",
+			"DOM",
+			"ES2022"
+		],
+		"types": [
+			"node"
+		],
+		"noLib": false,
+		"module": "nodenext",
+		"rootDir": "./src",
+		"moduleResolution": "nodenext",
+		"declaration": true,
+		"outDir": "./dist",
+		"preserveConstEnums": true,
+		"forceConsistentCasingInFileNames": true,
+		"strict": true,
+		"paths": {
+			"$/*": [
+				"./src/*"
+			]
+		},
+	},
+	"include": [
+		"src",
+	]
+}
